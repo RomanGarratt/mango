@@ -1,0 +1,5 @@
+numpy==2.5.5
+pillow==13.0.0
+pycozmo==0.9.0
+pytest==9.2.0
+ruff==0.17.8
